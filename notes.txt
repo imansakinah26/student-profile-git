@@ -1,0 +1,9 @@
+Important Git Commands:
+git init 
+git add 
+git commit
+git status 
+git log
+
+git add notes.txt
+git status
